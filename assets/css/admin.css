@@ -1,0 +1,403 @@
+.pearlgrid-admin {
+  max-width: 1100px;
+}
+
+.pearlgrid-admin__shell {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+  margin-top: 16px;
+}
+
+.pearlgrid-admin__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pearlgrid-admin__nav a {
+  display: block;
+  padding: 12px 14px;
+  border: 1px solid #e3d9cc;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #1c1915;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pearlgrid-admin__nav a.is-current {
+  border-color: #1c1915;
+  background: #1c1915;
+  color: #fbf7f1;
+}
+
+.pearlgrid-admin__nav span.is-disabled {
+  display: block;
+  padding: 12px 14px;
+  border: 1px solid #e3d9cc;
+  border-radius: 12px;
+  background: #f6f3ee;
+  color: #a3988c;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+
+.pearlgrid-admin__grid-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pearlgrid-admin__grid-actions .button {
+  margin: 0;
+}
+
+.pearlgrid-admin__form {
+  display: flex;
+  flex-direction: column;
+  min-height: 28rem;
+}
+
+.pearlgrid-admin__grids {
+  margin: 12px 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.pearlgrid-admin__form.is-auto {
+  display: block;
+  min-height: 0;
+  height: auto;
+}
+
+.pearlgrid-admin__create {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin: 12px 0 16px;
+}
+
+.pearlgrid-admin__create input[type="text"] {
+  flex: 1 1 16rem;
+  width: auto;
+  max-width: 24rem;
+  margin: 0;
+}
+
+.pearlgrid-admin__create .button {
+  margin: 0;
+}
+
+.pearlgrid-admin__grids li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 8px;
+  padding: 10px 12px;
+  border: 1px solid #e3d9cc;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.pearlgrid-admin__grids a {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1c1915;
+  text-decoration: none;
+}
+
+.pearlgrid-admin__grids li.is-current {
+  border-color: #9a3f16;
+  background: #f6e6da;
+}
+
+.pearlgrid-admin__grids form {
+  margin: 0;
+}
+
+.pearlgrid-admin__grids code {
+  display: block;
+  margin-top: 4px;
+}
+
+.pearlgrid-admin__lead {
+  max-width: 40rem;
+  font-size: 14px;
+}
+
+.pearlgrid-admin__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(16rem, 0.8fr);
+  gap: 20px;
+  align-items: start;
+  margin-top: 16px;
+}
+
+.pearlgrid-admin__form,
+.pearlgrid-admin__code {
+  background: #fbf7f1;
+  border: 1px solid #e3d9cc;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.pearlgrid-admin fieldset {
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+}
+
+.pearlgrid-admin legend {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.pearlgrid-admin input[type="number"],
+.pearlgrid-admin input[type="text"] {
+  width: 100%;
+  max-width: 100%;
+  min-height: 40px;
+  border: 1px solid #e3d9cc;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 6px 10px;
+}
+
+.pearlgrid-admin select {
+  min-height: 40px;
+  min-width: 12rem;
+  border: 1px solid #e3d9cc;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 6px 10px;
+}
+  max-width: 6rem;
+}
+
+.pearlgrid-admin .pearlgrid-admin__create {
+  gap: 24px;
+}
+
+.pearlgrid-admin .pearlgrid-admin__create input[type="text"] {
+  width: auto;
+  max-width: 24rem;
+}
+
+.pearlgrid-admin__choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.pearlgrid-admin__choices--stack {
+  grid-template-columns: 1fr;
+}
+
+.pearlgrid-admin__choices label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid #e3d9cc;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.pearlgrid-admin__choices label:has(input:checked) {
+  border-color: #1c1915;
+  background: #1c1915;
+  color: #fbf7f1;
+}
+
+.pearlgrid-admin__layout-picks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.pearlgrid-admin__layout-pick {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid #e3d9cc;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #1c1915;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pearlgrid-admin__layout-pick input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.pearlgrid-admin__layout-pick:has(input:checked) {
+  border: 2px solid #9a3f16;
+  background: #f6e6da;
+}
+
+.pearlgrid-admin__sample {
+  display: grid;
+  height: 128px;
+  margin: 0 0 12px;
+  padding: 8px;
+  border-radius: 12px;
+  background: #f3eee6;
+}
+
+.pearlgrid-admin__sample.is-justified {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.pearlgrid-admin__sample.is-justified > span {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: 0;
+  border-radius: 4px;
+  background: #ffffff;
+}
+
+.pearlgrid-admin__sample.is-justified i {
+  display: block;
+  height: 50%;
+  background: rgba(28, 25, 21, 0.25);
+}
+
+.pearlgrid-admin__sample.is-justified b {
+  display: block;
+  height: 4px;
+  margin: 4px 4px 0;
+  border-radius: 99px;
+  background: rgba(28, 25, 21, 0.65);
+}
+
+.pearlgrid-admin__sample.is-justified b + b {
+  width: 66%;
+  background: rgba(28, 25, 21, 0.35);
+}
+
+.pearlgrid-admin__sample.is-masonry {
+  display: flex;
+  gap: 6px;
+}
+
+.pearlgrid-admin__sample.is-masonry > span {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+}
+
+.pearlgrid-admin__sample.is-masonry i {
+  display: block;
+  border-radius: 4px;
+  background: #9a3f16;
+}
+
+.pearlgrid-admin__layout-copy {
+  display: block;
+  margin-top: 4px;
+  color: #3f382f;
+  font-weight: 400;
+}
+
+@media (max-width: 782px) {
+  .pearlgrid-admin__layout-picks {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pearlgrid-admin__hint,
+.pearlgrid-admin__always {
+  color: #5e564c;
+  font-size: 13px;
+}
+
+.pearlgrid-admin__colors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.pearlgrid-admin__color {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+}
+
+.pearlgrid-admin__color span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pearlgrid-admin__color input[type="color"] {
+  width: 100%;
+  height: 44px;
+  padding: 4px;
+  border: 1px solid #e3d9cc;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+@media (max-width: 782px) {
+  .pearlgrid-admin__layout,
+  .pearlgrid-admin__shell {
+    grid-template-columns: 1fr;
+  }
+
+  .pearlgrid-admin__nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .pearlgrid-admin__colors {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pearlgrid-admin__always {
+  margin: 0 0 16px 1.1rem;
+}
+
+.pearlgrid-admin .button-primary,
+.pearlgrid-admin #pearlgrid-copy {
+  min-height: 40px;
+  border-color: #9a3f16;
+  background: #9a3f16;
+}
+
+.pearlgrid-admin__kicker {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.pearlgrid-admin__code-actions {
+  margin: 8px 0 12px;
+}
+
+.pearlgrid-admin h2 {
+  margin-top: 28px;
+}
